@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/edson-argemon/">LinkedIn</a>
   &nbsp; · &nbsp;
-  <a href="https://github.com/argemon/landingpage_argemon">Portfólio</a>
+  <a href="https://edsonargemon.vercel.app">Portfólio</a>
   &nbsp; · &nbsp;
   <a href="https://github.com/argemon?tab=repositories">Todos os projetos</a>
 </p>
