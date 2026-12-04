@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Edson Argemon</title>
+  <desc id="desc">Engenharia de software. Do domínio à interface. C#, .NET e desenvolvimento web.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0d182b"/><stop offset="1" stop-color="#142e41"/></linearGradient>
+    <linearGradient id="accent"><stop stop-color="#67e8c5"/><stop offset="1" stop-color="#60a5fa"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#b3d6ed" stroke-opacity=".06"/></pattern>
+  </defs>
+  <rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#grid)"/>
+  <rect x="56" y="52" width="48" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="56" y="96" fill="#83dccd" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600" letter-spacing="4">ENGENHARIA DE SOFTWARE</text>
+  <text x="52" y="166" fill="#f1f6fc" font-family="Segoe UI,Arial,sans-serif" font-size="60" font-weight="700" letter-spacing="-2">Edson Argemon</text>
+  <text x="56" y="211" fill="#bdd0e2" font-family="Segoe UI,Arial,sans-serif" font-size="25">Do domínio à interface.</text>
+  <text x="56" y="267" fill="#8daac4" font-family="Consolas,monospace" font-size="16">C# / .NET / TYPESCRIPT / WEB</text>
+  <g transform="translate(956 102)" fill="none" stroke="url(#accent)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m0 30-30 28 30 28M110 30l30 28-30 28M76 0 36 116"/>
+  </g>
+  <circle cx="1109" cy="264" r="5" fill="#67e8c5"/>
+  <text x="1067" y="269" text-anchor="end" fill="#8daac4" font-family="Consolas,monospace" font-size="14">@argemon</text>
+</svg>
