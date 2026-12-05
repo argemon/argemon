@@ -16,7 +16,7 @@
 
 ## Olá, sou o Edson
 
-**Engenheiro de Software com CREA 1323515860**, com experiência em sistemas corporativos críticos, integrações e desenvolvimento full stack. Trabalho com **C# e .NET no backend** e **TypeScript no frontend**, conectando regras de negócio, arquitetura e experiência de uso.
+**Engenheiro de Software - CREA 1323515860**, com experiência em sistemas corporativos críticos, integrações e desenvolvimento full stack. Trabalho com **C# e .NET no backend** e **TypeScript no frontend**, conectando regras de negócio, arquitetura e experiência de uso.
 
 - **Sistemas de negócio:** experiência com folha de pagamento, sistemas fiscais e integração de serviços.
 - **Engenharia:** foco em qualidade, testes, desempenho e manutenção de aplicações.
